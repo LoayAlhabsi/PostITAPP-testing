@@ -1,7 +1,7 @@
 import {createSlice,createAsyncThunk} from '@reduxjs/toolkit';
 import axios from 'axios';
 
-const API = import.meta.env.VITE_API_URL || "http://localhost:3002";
+const API = import.meta.env.VITE_API_URL || "https://postitapp-testing2-server.onrender.com";
 
 export const login=createAsyncThunk("user/login",async(udata,{rejectWithValue})=>{
     try{
